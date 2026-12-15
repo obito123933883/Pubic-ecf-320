@@ -46,7 +46,7 @@
 		"socket.io": "^4.8.1",
 		"sqlite3": "^5.1.7",
 		"totp-generator": "^0.0.14",
-		"@dongdev/fca-unofficial": "^4.0.3",
+		"@dongdev/fca-unofficial": "latest",
 		"yt-search": "^2.13.1"
 	},
 	"scripts": {
